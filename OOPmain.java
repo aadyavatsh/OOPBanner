@@ -1,5 +1,11 @@
-public class HelloWorld{
-    public static void main(String args[]){
-            System.out.println("Hello World");
-    }
+class UC2OOPS {
+	public static void main(String args[]){
+		System.out.println("******    ******    ****     *******");
+		System.out.println("*    *    *    *    *   *    *");
+		System.out.println("*    *    *    *    *   *    *");
+		System.out.println("*    *    *    *    ****     *******");
+		System.out.println("*    *    *    *    *              *");
+		System.out.println("*    *    *    *    *              *");
+		System.out.println("******    ******    *        *******");
+	}
 }
